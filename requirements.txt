@@ -1,0 +1,13 @@
+arxiv
+langchain
+langchain-google-genai
+langchain-mcp-adapters
+langgraph
+fastmcp
+pydantic
+nest-asyncio
+pytest
+nbformat
+jupyter
+notebook
+ipywidgets
